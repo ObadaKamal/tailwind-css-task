@@ -10,6 +10,3 @@
     @apply hover:text-primary transition-all duration-300 hover:scale-120 inline-block;
 }
 
-@utility container{
-    @apply mx-auto py-4;
-}
